@@ -1,0 +1,48 @@
+- key: discovery
+  short: Scientific discovery
+  label: Scientific discovery
+  question: Which experiment would tell two hypotheses apart?
+  description: Fitting the evidence is not the same as explaining it. I’m interested in agents that propose competing mechanisms and choose a measurement where their predictions disagree.
+  parameter: Test input
+  options: [New range, Known range]
+  stages:
+    - label: Fit
+      caption: The observed response rises with the input. Both a linear model and a saturation model fit these observations.
+    - label: Predict
+      caption: Outside the observed range, one model predicts continued growth and the other predicts a plateau.
+      alternate: Inside the observed range, the two models predict the same response. Repeating this test cannot distinguish them.
+    - label: Measure
+      caption: The new measurement lands near the plateau. It favors saturation over linear growth without proving it.
+      alternate: The repeat agrees with both models. The agent has another observation but no reason to prefer one explanation.
+- key: rl
+  short: Reinforcement learning
+  label: Reinforcement learning · Ongoing
+  question: When should an agent pay to retrieve a memory?
+  description: I treat retrieval as a decision the agent can learn from feedback. A useful policy should spend effort on memories that change the answer and skip lookups that do not earn their cost.
+  parameter: Lookup cost
+  options: [Low, High]
+  stages:
+    - label: Estimate
+      caption: In this example, acting now has expected reward 0.55. Consulting memory raises it to 0.80 before the lookup cost.
+    - label: Price
+      caption: The lookup costs 0.05 reward units. Its expected net reward is 0.75.
+      alternate: The lookup costs 0.35 reward units. Its expected net reward falls to 0.45.
+    - label: Decide
+      caption: Retrieve. The expected gain after cost is 0.20 over acting immediately.
+      alternate: Act now. The extra evidence improves the prediction, but the lookup costs more than that improvement is worth.
+- key: rsi
+  short: Self-improvement
+  label: Recursive self-improvement (RSI)
+  question: Did the agent fix an answer or improve its review rule?
+  description: In recursive self-improvement, the review process is itself open to revision. I’m interested in which changes transfer to fresh tasks without breaking decisions the agent already gets right.
+  parameter: Candidate edit
+  options: [Review rule, Answer only]
+  stages:
+    - label: Trace
+      caption: The agent picked an outdated record. Its reviewer checked that the record existed, but never checked its date.
+    - label: Edit
+      caption: Revise the reviewer to compare effective dates when records conflict. Use that reviewer on the next attempt.
+      alternate: Store the corrected answer for this case. The reviewer still accepts records without checking their dates.
+    - label: Retest
+      caption: In this example, the revised reviewer fixes the original case, catches a fresh conflict, and leaves a valid answer unchanged.
+      alternate: The saved answer fixes the original case but misses a fresh date conflict. Passing the replay alone is not evidence of transfer.

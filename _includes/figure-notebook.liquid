@@ -1,0 +1,24 @@
+<section id="inside-the-papers" class="figure-book" aria-labelledby="figure-book-title" data-figure-book>
+  <h3 id="figure-book-title">Inside the papers</h3>
+  <div class="figure-index" role="group" aria-label="Choose a paper" hidden>
+    {% for item in site.data.figure_notes %}<button type="button" data-figure-select="{{ item.key }}" aria-controls="plate-{{ item.key }}" aria-pressed="{% if forloop.first %}true{% else %}false{% endif %}">{{ item.name }}</button>{% endfor %}
+  </div>
+  {% for item in site.data.figure_notes %}
+    {% assign img = item.image | prepend: '/assets/img/publication_preview/' %}
+    <figure id="plate-{{ item.key }}" class="paper-plate" data-plate="{{ item.key }}">
+      <div class="plate-art">
+        <div class="plate-image">
+          {% if forloop.first %}{% assign priority = 'eager' %}{% else %}{% assign priority = 'lazy' %}{% endif %}
+          {% include cinematic-image.liquid path=img alt=item.alt width=item.width height=item.height loading=priority %}
+          <span class="figure-marker" aria-hidden="true" hidden></span>
+        </div>
+      </div>
+      <figcaption>
+        <div class="plate-byline"><a href="#{{ item.paper }}">{{ item.name }} · {{ item.venue }}</a><a href="{{ img | relative_url }}" target="_blank" rel="noopener">Full figure ↗</a></div>
+        <ol class="plate-notes">{% for note in item.notes %}<li data-box="{{ note.box | join: ',' }}"><strong>{{ note.label }}</strong> <span>{{ note.text }}</span></li>{% endfor %}</ol>
+        <div class="plate-focus" role="group" aria-label="Figure annotations for {{ item.name }}" hidden>{% for note in item.notes %}<button type="button" aria-pressed="{% if forloop.first %}true{% else %}false{% endif %}"><small>{{ forloop.index | prepend: '0' }}</small> {{ note.label }}</button>{% endfor %}</div>
+        <p class="plate-note" aria-live="polite" hidden></p>
+      </figcaption>
+    </figure>
+  {% endfor %}
+</section>

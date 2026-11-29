@@ -1,6 +1,6 @@
 ---
 ---
-<article class="publication-row" id="{{ entry.key }}">
+<article class="publication-row" id="{{ entry.key }}" data-topics="{{ entry.topics | escape }}">
   <div class="publication-thumbnail">
     {% if entry.preview -%}
       <img

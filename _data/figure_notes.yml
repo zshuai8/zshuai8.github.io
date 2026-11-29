@@ -1,0 +1,54 @@
+- key: captain
+  name: CAPTAIN
+  venue: TMLR · 2026
+  paper: zhang2026_captain
+  image: captain-framework.png
+  width: 2400
+  height: 828
+  alt: Sources flow into an uncertainty encoder and a temporal calibrator, producing a prediction band.
+  notes:
+    - label: Sources
+      box: [0, 1, 38, 96]
+      text: Two sensors can agree and still be uncertain. We model uncertainty within each source as well as uncertainty in how their signals combine.
+    - label: Calibration
+      box: [42, 1, 24, 96]
+      text: Forecast errors at neighboring time steps are related. The calibrator models this dependence before constructing prediction intervals.
+    - label: Interval
+      box: [76, 18, 23, 73]
+      text: The shaded band is the output to read here. It describes a range of plausible values, not just a single forecast.
+- key: mentor
+  name: MentorPDM
+  venue: KDD · 2025
+  paper: zhang2025mentorpdm
+  image: mentorpdm.png
+  width: 612
+  height: 267
+  alt: Sensor streams enter graph-based pretraining and temporal contrastive learning before fault detection.
+  notes:
+    - label: Sensors
+      box: [7, 23, 14, 53]
+      text: Vibration, temperature, and current describe the same equipment from different angles. Their readings need not arrive at regular intervals.
+    - label: Time
+      box: [53, 12, 18, 74]
+      text: Nearby and distant time segments provide contrasting examples, so the model can learn useful representations before it sees fault labels.
+    - label: Curriculum
+      box: [71, 6, 12, 80]
+      text: The curriculum learns how much weight to give different examples and sensor modalities during training for fault detection.
+- key: agentpdm
+  name: AgentPDM
+  venue: CIKM · 2026
+  paper: zhang2026_agentpdm
+  image: agentpdm.png
+  width: 4477
+  height: 2158
+  alt: Sensor and physics evidence feed a decision process and a structured maintenance report.
+  notes:
+    - label: Signal
+      box: [20, 7, 25, 37]
+      text: The signal tools extract evidence in the time and frequency domains. A sentence generated about a fault is not itself a measurement.
+    - label: Physics
+      box: [20, 47, 25, 51]
+      text: Domain knowledge supplies a second check, such as whether a frequency peak matches a characteristic bearing fault.
+    - label: Report
+      box: [78, 7, 21, 87]
+      text: The report separates the diagnosis from its supporting evidence and limitations, so a reader can inspect why a fault was flagged.

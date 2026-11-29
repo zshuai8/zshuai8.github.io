@@ -1,0 +1,81 @@
+- key: knowledge
+  name: Memory & knowledge
+  topics:
+    - id: recall
+      name: Memory retrieval
+      phase: 8
+      question: Which memory is still true?
+      choices: [Before the change, After the change]
+      outcomes:
+        - The first station notice sends the agent to platform 2.
+        - A later notice moves the train to platform 5. The old note is still real, but no longer applies.
+    - id: compose
+      name: Composing knowledge
+      phase: 132
+      question: Can two facts answer a question neither answers alone?
+      choices: [Both links, One link missing]
+      outcomes:
+        - If A drains into B and B drains into C, the agent can trace a spill from A to C.
+        - With the second connection missing, the evidence stops at B. The agent cannot place the spill at C.
+    - id: edit
+      name: Memory editing
+      phase: -116
+      question: Should one exception rewrite a rule?
+      choices: [One-day closure, Permanent closure]
+      outcomes:
+        - Keep the usual entrance on file. A dated exception sends the agent to the side door today.
+        - Retire the old instruction. The side door is now the default, even on the next visit.
+- key: policy
+  name: Agentic RL
+  topics:
+    - id: explore
+      name: Exploration
+      phase: -45
+      question: Is the untried route worth a detour?
+      choices: [Take the known route, Try the shortcut]
+      outcomes:
+        - The agent reaches the goal on its familiar route and learns nothing about the shortcut.
+        - Trying the untested branch reveals a shorter route the agent can use on its next trip.
+    - id: credit
+      name: Credit assignment
+      phase: 78
+      question: Which earlier action earned the reward?
+      choices: [Final reward, Step feedback]
+      outcomes:
+        - Success lights up the end of the sequence, but does not say which move mattered.
+        - Feedback traces the success back to the middle move, where the agent picked up the key.
+    - id: tools
+      name: Tool-use costs
+      phase: -166
+      question: When is one more lookup worth it?
+      choices: [Cheap lookup, Costly lookup]
+      outcomes:
+        - In this example a lookup costs less than the expected gain. The agent checks the evidence.
+        - The tool gives the same information, but the higher cost tips the decision toward acting now.
+- key: inquiry
+  name: Discovery & revision
+  topics:
+    - id: probe
+      name: Experiment design
+      phase: 49
+      question: Where would two hypotheses disagree?
+      choices: [Repeat a measurement, Probe the boundary]
+      outcomes:
+        - Both hypotheses predict the same response in the measured range. Another sample there settles little.
+        - At the boundary one prediction levels off and the other keeps rising. A measurement can distinguish them.
+    - id: isolate
+      name: Causal tests
+      phase: 169
+      question: What actually changed the outcome?
+      choices: [Change two inputs, Hold one fixed]
+      outcomes:
+        - Heat and light rise together. A larger response cannot tell the agent which input caused it.
+        - Hold light constant and change only heat. The difference now tests a specific explanation.
+    - id: revise
+      name: Self-improvement
+      phase: -82
+      question: Did the agent fix an answer or its way of checking?
+      choices: [Patch the answer, Revise the check]
+      outcomes:
+        - The correction fixes the first case. A new record with an expired date slips through again.
+        - A date check catches the same kind of error in a fresh record. That second case tests whether the edit transfers.

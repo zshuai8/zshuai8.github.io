@@ -2,89 +2,57 @@
 layout: cinematic
 title: Shuaicheng Zhang
 permalink: /
-description: AI Engineer at LinkedIn and Computer Science Ph.D. from Virginia Tech. Exploring agentic AI, graph reasoning, and reliable learning systems.
+description: Shuaicheng Zhang works on reinforcement learning and agent memory at LinkedIn. His Ph.D. research at Virginia Tech focused on learning from evolving networks and multimodal signals.
 ---
 
-<section class="hero dark-stage" id="about" aria-labelledby="hero-title">
-  <canvas class="hero-constellation" data-constellation aria-hidden="true"></canvas>
-  <div class="hero-glow" aria-hidden="true"></div>
-  <div class="hero-inner section-shell">
-    <div class="hero-copy">
-      <p class="eyebrow hero-identity">Shuaicheng Zhang <span>Researcher &amp; AI engineer</span></p>
-      <h1 id="hero-title">Exploring an<br><em>open world.</em></h1>
-      <p class="hero-description">I build AI systems that connect<br class="desktop-break"> structure, context, and evidence.</p>
-      <p class="hero-affiliation">AI Engineer at <strong>LinkedIn.</strong><br>Ph.D. in Computer Science, <strong>Virginia Tech.</strong></p>
-      <div class="hero-actions"><a class="button button-blue" href="#publications">Explore the research <span aria-hidden="true">↓</span></a><a class="text-link light-link" href="#contact">Let’s connect <span aria-hidden="true">↗</span></a></div>
-      <div class="profile-links" aria-label="Professional profiles">
-        <a href="https://scholar.google.com/citations?user={{ site.data.socials.scholar_userid }}" target="_blank" rel="noopener noreferrer">Google Scholar <span aria-hidden="true">↗</span></a>
-        <a href="https://www.linkedin.com/in/{{ site.data.socials.linkedin_username }}" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
-        <a href="mailto:{{ site.data.socials.email }}">Email <span aria-hidden="true">↗</span></a>
-      </div>
+<section id="about" class="intro-shell section-shell" aria-labelledby="hero-title">
+  <div class="intro-copy">
+    <div class="identity">
+      {% include cinematic-image.liquid path="/assets/img/profile-2026.png" alt="Shuaicheng Zhang" width=120 height=150 sizes="(max-width: 620px) 88px, 120px" loading="eager" %}
+      <div><strong>AI Engineer at LinkedIn</strong><span>Ph.D. · Virginia Tech</span></div>
     </div>
-    <figure class="hero-portrait">
-      <div class="portrait-light" aria-hidden="true"></div>
-      <div class="portrait-frame">{% include cinematic-image.liquid path="/assets/img/profile-2026.png" alt="Shuaicheng Zhang" width=1122 height=1402 loading="eager" sizes="(min-width: 1600px) 390px, (min-width: 841px) 350px, 290px" %}</div>
-      <figcaption>Hi, I’m Shuaicheng.</figcaption>
-    </figure>
+    <h1 id="hero-title">Shuaicheng Zhang</h1>
+    <p class="intro-bio">Hi, I’m Shuaicheng. I’m an AI engineer at <a href="https://www.linkedin.com/">LinkedIn</a> working on <a href="#path-rl">reinforcement learning and memory</a> for LLM agents. I did my Ph.D. in Computer Science at <a href="https://cs.vt.edu/">Virginia Tech</a> with <a href="https://cs.vt.edu/people/faculty/dawei-zhou.html">Prof. Dawei Zhou</a>, working on evolving networks and multimodal data.</p>
+    <p class="intro-bio">I’m interested in what agents can contribute to <a href="#path-discovery">scientific discovery</a>, from choosing the next experiment to <a href="#path-rsi">revising how they learn</a> when a result surprises them.</p>
+    <div class="intro-links"><a href="https://scholar.google.com/citations?user={{ site.data.socials.scholar_userid }}">Google Scholar ↗</a><a href="https://www.linkedin.com/in/{{ site.data.socials.linkedin_username }}">LinkedIn ↗</a><a href="{{ '/assets/pdf/cv.pdf' | relative_url }}">CV ↗</a><a href="mailto:{{ site.data.socials.email }}">Email ↗</a></div>
   </div>
-  <div class="hero-bottom section-shell"><span>Curiosity. Evidence. Impact.</span><a href="#research">Research interests <span aria-hidden="true">↓</span></a></div>
+  {% include research-atlas.liquid %}
 </section>
 
-<section class="research-section section-space ambient-section" id="research" aria-labelledby="research-title">
-  {% assign background = site.data.world_backgrounds[0] %}
-  {% include world-background.liquid scene=background %}
+<section class="research-section section-space" id="research" aria-labelledby="research-title">
   <div class="section-shell">
-    <div class="section-heading reveal"><p class="eyebrow">Research interests</p><h2 id="research-title">From better models.<br><span class="muted">To useful systems.</span></h2></div>
-    <div class="research-intro reveal"><p>My work connects agentic reasoning, graph learning, and reliable AI. I’m interested in how models use structure and context to make sense of an open, changing world.</p><p>I completed my Ph.D. at Virginia Tech, advised by Dr. Dawei Zhou at the Sanghani Center for AI and Data Analytics. At LinkedIn, I bring that research depth to modeling and systems at scale.</p></div>
-    <div class="research-explorer reveal">
-      <div class="research-options" role="group" aria-label="Explore research areas">
-        <button type="button" class="research-option is-active" data-research="agents" aria-pressed="true" aria-controls="research-detail"><span class="option-number">01</span><span>Agentic AI</span><span aria-hidden="true">↗</span></button>
-        <button type="button" class="research-option" data-research="memory" aria-pressed="false" aria-controls="research-detail"><span class="option-number">02</span><span>Memory &amp; context</span><span aria-hidden="true">↗</span></button>
-        <button type="button" class="research-option" data-research="graphs" aria-pressed="false" aria-controls="research-detail"><span class="option-number">03</span><span>Graph reasoning</span><span aria-hidden="true">↗</span></button>
-        <button type="button" class="research-option" data-research="multimodal" aria-pressed="false" aria-controls="research-detail"><span class="option-number">04</span><span>Multimodal learning</span><span aria-hidden="true">↗</span></button>
-        <button type="button" class="research-option" data-research="systems" aria-pressed="false" aria-controls="research-detail"><span class="option-number">05</span><span>Real-world systems</span><span aria-hidden="true">↗</span></button>
-      </div>
-      <div class="research-detail dark-stage" id="research-detail" aria-live="polite" aria-atomic="true">
-        <div class="research-diagram" aria-hidden="true"><span class="diagram-orbit orbit-a"></span><span class="diagram-orbit orbit-b"></span><span class="diagram-orbit orbit-c"></span><span class="diagram-core">AI</span><span class="diagram-node node-a"></span><span class="diagram-node node-b"></span><span class="diagram-node node-c"></span></div>
-        <p class="eyebrow" data-research-kicker>Reasoning → action</p>
-        <h3 data-research-title>Intelligence that takes the next step.</h3>
-        <p data-research-copy>Agents that plan, use tools, and coordinate reasoning across complex evidence. Connecting model capabilities to the decisions a working system needs to make.</p>
-        <p class="research-tags" data-research-tags>Planning / Tool use / Evidence</p>
-      </div>
+    <p class="section-number">01 / Research</p>
+    <div class="section-heading" id="path-knowledge"><h2 id="research-title">Open questions</h2><p>My papers report results. These are small thought experiments about what I’d like to understand next.</p></div>
+    <div class="study-grid">
+      {% for path in site.data.research_paths %}
+        <details id="path-{{ path.key }}" class="study" data-study="{{ path.key }}"{% if forloop.first %} open{% endif %}>
+          <summary><span class="study-index">{{ forloop.index | prepend: '0' }}</span><span class="study-title"><span class="field-label">{{ path.label }}</span><strong>{{ path.question }}</strong></span><span class="fold-mark" aria-hidden="true"></span></summary>
+          <div class="study-body"><p class="study-description">{{ path.description }}</p>
+          <figure class="study-figure">
+            <div class="study-parameter" hidden><span>{{ path.parameter }}</span><div role="group" aria-label="{{ path.parameter }}">{% for option in path.options %}<button type="button" data-case="{{ forloop.index0 }}" aria-pressed="{% if forloop.first %}true{% else %}false{% endif %}">{{ option }}</button>{% endfor %}</div></div>
+            <canvas data-diagram="{{ path.key }}" aria-hidden="true"></canvas>
+            <figcaption><ol class="study-stages">{% for stage in path.stages %}<li><strong>{{ stage.label }}</strong> <span>{{ stage.caption }}</span>{% if stage.alternate %}<small data-alternate><b>{{ path.options[1] }}:</b> <span>{{ stage.alternate }}</span></small>{% endif %}</li>{% endfor %}</ol>
+              <div class="study-player" hidden><div class="study-steps" role="group" aria-label="Stages: {{ path.short }}">{% for stage in path.stages %}<button type="button" data-stage="{{ forloop.index0 }}" aria-pressed="{% if forloop.first %}true{% else %}false{% endif %}">{{ stage.label }}</button>{% endfor %}</div>
+                <button class="study-play" type="button" aria-label="Pause this sequence" title="Pause this sequence"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path class="seq-pause" d="M7 4v12M13 4v12"/><path class="seq-play" d="m6 3 10 7-10 7Z"/></svg></button>
+              </div><p class="study-caption" hidden></p></figcaption>
+          </figure>
+          </div>
+        </details>
+      {% endfor %}
     </div>
   </div>
 </section>
 
-<section class="publications-section section-space ambient-section" id="publications" aria-labelledby="papers-title">
-  {% assign background = site.data.world_backgrounds[1] %}
-  {% include world-background.liquid scene=background %}
+<section class="news-section section-space" id="news" aria-labelledby="news-title">
   <div class="section-shell">
-    <div class="heading-with-link reveal"><div class="section-heading"><p class="eyebrow">Selected publications</p><h2 id="papers-title">Ideas, put to the test.</h2></div><a class="text-link" href="https://scholar.google.com/citations?user={{ site.data.socials.scholar_userid }}" target="_blank" rel="noopener noreferrer">Google Scholar <span aria-hidden="true">↗</span></a></div>
-    <div class="featured-papers">
-      <article class="paper-feature reveal">
-        <div class="paper-feature-copy"><p class="paper-meta">TMLR 2026 <span>Published</span></p><h3>CAPTAIN<span class="paper-title-period">.</span></h3><p class="paper-deck">Forecasts with a fuller<br>picture of uncertainty.</p><p class="paper-description">A framework that models uncertainty within sources, across sources, and over time, bringing conformal prediction to multi-source time-series forecasting.</p><div class="paper-feature-links"><a href="https://openreview.net/forum?id=WJjlXHo4yS" target="_blank" rel="noopener noreferrer">Read the paper <span aria-hidden="true">↗</span></a><a href="https://github.com/zshuai8/2026-TMLR-CAPTAIN" target="_blank" rel="noopener noreferrer">Code <span aria-hidden="true">↗</span></a></div></div>
-        <figure class="paper-figure">{% include cinematic-image.liquid path="/assets/img/publication_preview/captain-framework.png" alt="CAPTAIN framework: uncertainty across multiple sources and temporal dependencies" width=2400 height=828 %}<figcaption>Conformal-Prediction-Based Multi-Source Time-Series Forecasting</figcaption></figure>
-      </article>
-      <article class="paper-feature paper-feature-agent reveal">
-        <div class="paper-feature-copy"><p class="paper-meta">CIKM 2026 <span>Accepted</span></p><h3>AgentPDM<span class="paper-title-period">.</span></h3><p class="paper-deck">Reasoning from signals.<br>Decisions with context.</p><p class="paper-description">Context-driven agentic reasoning for predictive maintenance, connecting sensor evidence with physics and domain knowledge to produce structured diagnoses and maintenance recommendations.</p><div class="paper-feature-links"><a href="#zhang2026_agentpdm">Explore the overview <span aria-hidden="true">↓</span></a><a href="https://cikm2026.diag.uniroma1.it/" target="_blank" rel="noopener noreferrer">CIKM 2026 <span aria-hidden="true">↗</span></a></div></div>
-        <figure class="paper-figure">{% include cinematic-image.liquid path="/assets/img/publication_preview/agentpdm.png" alt="AgentPDM architecture connecting signal analysis, domain knowledge, and a decision agent" width=800 height=460 %}<figcaption>Context-Driven Agentic Reasoning for Predictive Maintenance</figcaption></figure>
-      </article>
-    </div>
-    <a class="award-note reveal" href="#lin2025_h2gb"><span class="award-symbol" aria-hidden="true">✳</span><div><p class="eyebrow">KDD 2025 · Best Paper · Datasets &amp; Benchmarks</p><p>When Heterophily Meets Heterogeneity</p></div><span aria-hidden="true">↗</span></a>
-    <details class="publication-collection reveal" id="all-publications"><summary><span>All publications <span class="summary-note">2022—2026</span></span><span class="expand-sign" aria-hidden="true">+</span></summary><div class="publication-list">{% bibliography --template bib-cinematic %}</div></details>
-  </div>
-</section>
-
-<section class="news-section dark-stage section-space" id="news" aria-labelledby="news-title">
-  <div class="section-shell">
-    <div class="section-heading reveal"><p class="eyebrow">A new chapter</p><h2 id="news-title">The latest.<br><span class="muted">And what comes next.</span></h2></div>
-    <div class="news-cards">
-      <article class="news-card reveal"><time datetime="2026-08">August 2026</time><div><span class="news-category">Research</span><h3>AgentPDM is<br>heading to CIKM.</h3><p>Our work on context-driven agentic reasoning for predictive maintenance has been accepted at CIKM 2026.</p></div><a href="#zhang2026_agentpdm" class="text-link light-link">Explore the work <span aria-hidden="true">↗</span></a></article>
-      <article class="news-card reveal"><time datetime="2026-06">June 2026</time><div><span class="news-category">Publication</span><h3>CAPTAIN.<br>Published in TMLR.</h3><p>Bringing source interactions and temporal dependence together for uncertainty-aware forecasting.</p></div><a href="https://openreview.net/forum?id=WJjlXHo4yS" class="text-link light-link" target="_blank" rel="noopener noreferrer">Read the paper <span aria-hidden="true">↗</span></a></article>
-      <article class="news-card reveal"><time datetime="2026-05">May 2026</time><div><span class="news-category">Milestone</span><h3>Ph.D. complete.<br>Curiosity continues.</h3><p>Passed my final defense at Virginia Tech. Grateful for the people, questions, and collaborations along the way.</p></div><a href="#internship" class="text-link light-link">The journey so far <span aria-hidden="true">↗</span></a></article>
+    <div class="section-heading"><p class="section-number">02 / Updates</p><h2 id="news-title">Recent news</h2></div>
+    <div class="news-ledger">
+      <p><time datetime="2026-08">Aug 2026</time><span>Paper</span><a href="#zhang2026_agentpdm">AgentPDM accepted at CIKM 2026 ↗</a></p>
+      <p><time datetime="2026-06">Jun 2026</time><span>Paper</span><a href="#zhang2026_captain">CAPTAIN published in Transactions on Machine Learning Research ↗</a></p>
+      <p><time datetime="2026-05">May 2026</time><span>Milestone</span><strong>Passed my final defense and officially became Dr. Shuaicheng Zhang!</strong></p>
+      <p id="snn-talk"><time datetime="2026-04">Apr 2026</time><span>Talk</span><strong>Gave a talk at the Virginia Tech SNN Group on an agentic co-design system for hypothesis generation in spiking neural network (SNN) design.</strong></p>
     </div>
     <details class="news-history reveal"><summary>Earlier moments <span class="expand-sign" aria-hidden="true">+</span></summary><div class="history-grid">
-      <p><time>April 2026</time>Presented an agentic co-design system for hypothesis generation in SNN design at Virginia Tech.</p>
       <p><time>January 2026</time>Gave an invited talk at Microsoft Research on open-world graph learning.</p>
       <p><time>January 2026</time>Started an ORNL internship on GraphRAG for scientific discovery.</p>
       <p><time>December 2025</time>Presented a NeurIPS 2025 poster in San Diego.</p>
@@ -107,13 +75,32 @@ description: AI Engineer at LinkedIn and Computer Science Ph.D. from Virginia Te
   </div>
 </section>
 
-<section class="journey-section section-space ambient-section" id="internship" aria-labelledby="journey-title">
-  {% assign background = site.data.world_backgrounds[2] %}
-  {% include world-background.liquid scene=background %}
+<section class="publications-section section-space" id="publications" aria-labelledby="papers-title">
+  <div class="section-shell">
+    <div class="heading-with-link reveal"><div class="section-heading"><p class="section-number">03 / Bibliography</p><h2 id="papers-title">Publications</h2></div><a class="text-link" href="https://scholar.google.com/citations?user={{ site.data.socials.scholar_userid }}" target="_blank" rel="noopener noreferrer">Google Scholar <span aria-hidden="true">↗</span></a></div>
+    {% include figure-notebook.liquid %}
+    <a class="award-note reveal" href="#lin2025_h2gb"><span class="award-symbol" aria-hidden="true">✳</span><div><p class="eyebrow">KDD 2025 · Best Paper · Datasets &amp; Benchmarks</p><p>When Heterophily Meets Heterogeneity</p></div><span aria-hidden="true">↗</span></a>
+    <div class="publication-collection" id="all-publications">
+      <h3>Paper index</h3>
+      <div class="filter-bar" data-filters hidden>
+        <div role="group" aria-label="Filter publications by research topic">
+          <button type="button" data-filter="all" aria-pressed="true">All papers</button>
+          <button type="button" data-filter="graphs" aria-pressed="false">Graph learning</button>
+          <button type="button" data-filter="agents" aria-pressed="false">Agentic systems</button>
+          <button type="button" data-filter="signals" aria-pressed="false">Forecasting</button>
+        </div>
+        <output aria-live="polite" data-paper-count></output>
+      </div>
+      <div class="publication-list">{% bibliography --template bib-cinematic %}</div>
+    </div>
+  </div>
+</section>
+
+<section class="journey-section section-space" id="internship" aria-labelledby="journey-title">
   <div class="section-shell journey-grid">
-    <div class="journey-heading section-heading reveal"><p class="eyebrow">Experience</p><h2 id="journey-title">Different teams.<br><span class="muted">A wider lens.</span></h2><p class="section-description">Each chapter has shaped how I think about research, collaboration, and building things that matter.</p><a class="text-link" href="#cv">View my CV <span aria-hidden="true">↗</span></a></div>
+    <div class="journey-heading section-heading reveal"><p class="section-number">04 / Experience</p><h2 id="journey-title">Experience</h2><p>I recently completed my Ph.D. in Computer Science at Virginia Tech, advised by Dr. Dawei Zhou at the Sanghani Center.</p><a class="text-link" href="#cv">View my CV <span aria-hidden="true">↗</span></a></div>
     <div class="experience-list">
-      <article class="experience-item experience-current reveal"><span class="experience-year">Now</span><div class="experience-logo linkedin-logo" aria-hidden="true">in</div><div><h3>LinkedIn</h3><p>AI Engineer</p><span>Modeling · Intelligence at scale</span></div></article>
+      <article class="experience-item experience-current reveal"><span class="experience-year">Now</span><div class="experience-logo linkedin-logo" aria-hidden="true">in</div><div><h3>LinkedIn</h3><p>AI Engineer</p><span>Agent memory · Reinforcement learning · Recursive self-improvement</span></div></article>
       <article class="experience-item reveal"><span class="experience-year">2026</span><img class="experience-logo" src="{{ '/assets/img/logos/ornl.png' | relative_url }}" alt="" loading="lazy" width="64" height="64"><div><h3>Oak Ridge National Laboratory</h3><p>Research Intern</p><span>GraphRAG for scientific discovery</span></div></article>
       <article class="experience-item reveal"><span class="experience-year">2025</span><img class="experience-logo" src="{{ '/assets/img/logos/microsoft.png' | relative_url }}" alt="" loading="lazy" width="64" height="64"><div><h3>Microsoft Research</h3><p>Research Intern</p><span>GNNs for database foundation models</span></div></article>
       <article class="experience-item reveal"><span class="experience-year">2023</span><img class="experience-logo" src="{{ '/assets/img/logos/ibm.png' | relative_url }}" alt="" loading="lazy" width="64" height="64"><div><h3>MIT–IBM Watson AI Lab</h3><p>Research Intern</p><span>Deep graph generative models</span></div></article>
@@ -125,7 +112,7 @@ description: AI Engineer at LinkedIn and Computer Science Ph.D. from Virginia Te
 
 <section class="cats-section section-space" id="cats" aria-labelledby="cats-title">
   <div class="section-shell">
-    <div class="heading-with-link reveal"><div class="section-heading"><p class="eyebrow">A life outside the lab</p><h2 id="cats-title">My favorite collaborators.</h2><p class="section-description">Jojo and Joy. Experts in curiosity, comfort,<br>and perfectly timed keyboard interruptions.</p></div><span class="cat-footnote">No papers. Plenty of supervision.</span></div>
+    <div class="heading-with-link reveal"><div class="section-heading"><h2 id="cats-title">Miscellaneous</h2><p class="section-description">At home with Jojo and Joy.</p></div></div>
     <div class="cat-gallery">
       <figure class="cat-photo reveal">{% include cinematic-image.liquid path="/assets/img/cats/jojo.jpg" alt="Jojo relaxing at home" %}<figcaption><strong>Jojo</strong><span>Chief Comfort Officer</span></figcaption></figure>
       <figure class="cat-photo reveal">{% include cinematic-image.liquid path="/assets/img/cats/joy.jpg" alt="Joy relaxing at home" %}<figcaption><strong>Joy</strong><span>Director of Curiosity</span></figcaption></figure>
@@ -136,14 +123,14 @@ description: AI Engineer at LinkedIn and Computer Science Ph.D. from Virginia Te
 
 <section class="visitors-section section-space" id="visitors" aria-labelledby="visitors-title">
   <div class="section-shell visitor-grid">
-    <div class="section-heading reveal"><p class="eyebrow">Around the world</p><h2 id="visitors-title">Ideas travel.</h2><p class="section-description">A world of curious minds.<br>Thanks for stopping by, wherever you are.</p><a class="text-link" href="https://mapmyvisitors.com/web/1bygl" target="_blank" rel="noopener noreferrer">Explore the visitor map <span aria-hidden="true">↗</span></a></div>
+    <div class="section-heading reveal"><h2 id="visitors-title">Visitor map</h2><a class="text-link" href="https://mapmyvisitors.com/web/1bygl" target="_blank" rel="noopener noreferrer">Explore the visitor map <span aria-hidden="true">↗</span></a></div>
     <div class="visitor-map reveal" data-visitor-map><div class="map-shell"><script defer type="text/javascript" id="mapmyvisitors" src="https://mapmyvisitors.com/map.js?d=oDYSsGlQS3Ozmpt9A1tmVGUazl680ppRGgpmjQVzkr8&cl=ffffff&w=a"></script><noscript><p>The live map needs JavaScript. <a href="https://mapmyvisitors.com/web/1bygl">View visitor history.</a></p></noscript></div><p class="map-caption">Our global community <span>MapMyVisitors</span></p></div>
   </div>
 </section>
 
 <section class="contact-section dark-stage section-space" id="contact" aria-labelledby="contact-title">
   <div class="section-shell">
-    <p class="eyebrow reveal">The next conversation</p><h2 id="contact-title" class="reveal">Good ideas start<br>with <em>a hello.</em></h2><a class="contact-email reveal" href="mailto:{{ site.data.socials.email }}">{{ site.data.socials.email }} <span aria-hidden="true">↗</span></a>
+    <h2 id="contact-title">Get in touch</h2><p class="contact-note">I welcome collaborations on how agents select evidence, learn from feedback, and use domain knowledge to investigate scientific questions.</p><a class="contact-email reveal" href="mailto:{{ site.data.socials.email }}">{{ site.data.socials.email }} <span aria-hidden="true">↗</span></a>
     <div class="contact-bottom reveal"><div class="profile-links"><a href="https://www.linkedin.com/in/{{ site.data.socials.linkedin_username }}" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a><a href="https://scholar.google.com/citations?user={{ site.data.socials.scholar_userid }}" target="_blank" rel="noopener noreferrer">Google Scholar <span aria-hidden="true">↗</span></a><a href="#visitors">Visitor map <span aria-hidden="true">↗</span></a></div><div id="cv" class="cv-actions"><a class="button button-glass" href="{{ '/assets/pdf/cv.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">Curriculum vitae <span aria-hidden="true">↗</span></a><button class="cv-preview-toggle text-link light-link" type="button" data-cv-toggle aria-expanded="false" aria-controls="cv-preview">Preview CV</button></div></div>
     <div id="cv-preview" class="cv-preview" hidden><iframe title="Shuaicheng Zhang curriculum vitae" data-src="{{ '/assets/pdf/cv.pdf' | relative_url }}" loading="lazy"></iframe><p><a href="{{ '/assets/pdf/cv.pdf' | relative_url }}">Open the PDF directly</a> if the preview is unavailable.</p></div>
   </div>
